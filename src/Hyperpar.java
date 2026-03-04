@@ -1,10 +1,18 @@
 public class Hyperpar {
     private long num;
 
+    /**
+     * Constructor de la clase Hyperpar.
+     * @param num Número que se almacena.
+     */
     public Hyperpar(long num) {
         this.num = num;
     }
 
+    /**
+     * Comprueba si el número almacenado es hyperpar.
+     * @return true si todos los dígitos son pares, false si alguno no lo es.
+     */
     public boolean esHyperpar() {
         boolean res = true;
         String numS = (String.valueOf(num));
